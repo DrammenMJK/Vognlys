@@ -6,7 +6,7 @@ Vognbelysning for modelljernbane. KiCad 9-prosjekt.
 
 ![Skjema](docs/Vognlys.svg)
 
-Skjemaet har tre kretser. Alle tar strøm fra hjulene via en likeretterbro (B40D) og en glattekondensator:
+Skjemaet har tre kretser. Alle tar strøm fra hjulene via en likeretterbro ([B40D](https://www.digikey.no/en/products/detail/diotec-semiconductor/B40D/22192299)) og en elektrolyttkondensator:
 
 1. **Prinsipp** (øverst): to grener, hver med formotstand og LED.
 2. **Praktisk** (midten): formotstand og fire LED-er i serie.
@@ -19,7 +19,7 @@ KiCad har ikke noe symbol for en LED-stripe. Symbolet for stripen (D9) er bare e
 1. Velleman 12V LED-stripe. Hver seksjon er 5 cm, med 3 LED-er i serie og en 180 ohm motstand.
 2. Ved 12V er spenningsfallet over motstanden ca. 3V, og seksjonen trekker ca. 17 mA (målt). Den lyser veldig sterkt.
 3. Obs: med 15V dobles strømmen, og med 18V tredobles den.
-4. 2-3 mA er nok. Spenningen over glattekondensatoren er ca. 20V, og formotstanden skal ta spenningen over stripen ned til ca. 8-9V.
+4. 2-3 mA er nok. Spenningen over elektrolyttkondensatoren er ca. 20V, og formotstanden skal ta spenningen over stripen ned til ca. 8-9V.
 5. Alternativ: koble 2 seksjoner på 5 cm i serie, pluss en formotstand.
 
 ## LED-buffer
