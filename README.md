@@ -84,3 +84,25 @@ Kjør etter endringer i skjemaet:
 ```sh
 kicad-cli sch export svg -o docs Vognlys.kicad_sch
 ```
+
+## Komponenter
+
+Med brolikeretteren får du vel en ca 20V DCV ut. Lysdiodene slutter å lyse på ca 3V. Og det blir selvfølgelig mindre etterhvert. Hver lysdiode trenger egentlig ikke mer enn ca 3 mA pr stk. Max 5mA. (Man sier de skal ha 20mA, men da blir du blendet.)
+Kjører du 10stk, så har du 50 mA max.
+
+Så med en 1000 uF/25V electrolytic capacitor så holder dette ca 0.5 sekunder.
+Det er nok til at den lyser pent når den mister litt strømkontakt når den kjører.
+Har du 5 dioder, så dobler tiden seg. Du trenger ikke mer enn det.
+
+1000 µF er en rimelig en, men den er litt stor. Så du må kanskje ned i 470uF eller 220 uF.
+
+Alle er 25V. Størrelse er diameter x høyde. Prisen er pr stk ved kjøp av 100 stk, uten mva.
+
+| Kapasitans | Komponent                                                                                                  | Størrelse      | Pris    |
+|------------|------------------------------------------------------------------------------------------------------------|----------------|---------|
+| 1000 µF    | [Würth 860020475018](https://www.digikey.no/en/products/detail/w%C3%BCrth-elektronik/860020475018/5727072) | 10 x 21,5 mm   | kr 3,98 |
+| 470 µF     | [Würth 860020474014](https://www.digikey.no/en/products/detail/w%C3%BCrth-elektronik/860020474014/5727068) | 8 x 13 mm      | kr 2,47 |
+| 220 µF     | [Würth 860020474012](https://www.digikey.no/en/products/detail/w%C3%BCrth-elektronik/860020474012/5727066) | 8 x 13 mm      | kr 1,67 |
+
+Jeg kjøpte sist en eske fra AliExpress med et sett av forskjellige verdier. Kan være verdt det.
+Ellers så kjøper du f.eks. 20 stk av hver størrelse og så ser du hva som passer i praksis.
