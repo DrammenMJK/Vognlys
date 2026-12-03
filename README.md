@@ -104,6 +104,11 @@ Alle er 25V. Størrelse er diameter x høyde. Prisen er pr stk ved kjøp av 100 
 | 1000 µF    | [Würth 860020475018](https://www.digikey.no/en/products/detail/w%C3%BCrth-elektronik/860020475018/5727072) | 10 x 21,5 mm   | kr 3,98 |
 | 470 µF     | [Würth 860020474014](https://www.digikey.no/en/products/detail/w%C3%BCrth-elektronik/860020474014/5727068) | 8 x 13 mm      | kr 2,47 |
 | 220 µF     | [Würth 860020474012](https://www.digikey.no/en/products/detail/w%C3%BCrth-elektronik/860020474012/5727066) | 8 x 13 mm      | kr 1,67 |
+| 100 µF     | [Würth 860020473008](https://www.digikey.no/en/products/detail/w%C3%BCrth-elektronik/860020473008/5727062) | 6,3 x 12,5 mm  | $0,10   |
+
+Prisen for 100 µF er hentet fra digikey.com i USD.
+
+Likeretterbroen er en [Diotec B40D](https://www.digikey.no/en/products/detail/diotec-semiconductor/B40D/22192299), 80V og 1A. Den koster kr 2,55 pr stk ved kjøp av 100 stk, uten mva.
 
 Jeg kjøpte sist en eske fra AliExpress med et sett av forskjellige verdier. Kan være verdt det.
 Ellers så kjøper du f.eks. 20 stk av hver størrelse og så ser du hva som passer i praksis.
