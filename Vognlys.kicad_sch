@@ -1299,7 +1299,7 @@
 		)
 		(uuid "302cc63d-f7af-483d-98a8-258649f7f149")
 	)
-	(text "Bør være 12V"
+	(text "Bør være ca 8-9V"
 		(exclude_from_sim no)
 		(at 113.538 159.004 0)
 		(effects
@@ -1308,6 +1308,16 @@
 			)
 		)
 		(uuid "6062cfa2-f025-40de-96ac-64a0952e570b")
+	)
+	(text "En Velleman strip bruker ca 17 mA ved 12V. Den lyser VELDIG sterkt. 2-3 mA er nok, så 2 stk 5 cm striper kan koples i serie, pluss en formotstand"
+		(exclude_from_sim no)
+		(at 98.298 192.532 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "69615fbf-d7f7-48d7-a3a7-ad16b1c11d18")
 	)
 	(text "Ca 20V"
 		(exclude_from_sim no)
