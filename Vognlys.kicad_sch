@@ -1329,7 +1329,7 @@
 		)
 		(uuid "699ad655-43ad-4f05-9af6-cf4401adea6e")
 	)
-	(text "Velleman 12V Led strip (Hver seksjon er 5 cm, med 3 leds, trekker 3.5 mA)"
+	(text "Velleman 12V Led strip (Hver seksjon er 5 cm, med 3 leds, trekker 17 mA)"
 		(exclude_from_sim no)
 		(at 67.31 148.844 0)
 		(effects
