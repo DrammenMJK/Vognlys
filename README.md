@@ -68,14 +68,15 @@ python led_buffer_plot.py
 
 ## Filer
 
-| Fil                        | Innhold                     |
-|----------------------------|-----------------------------|
-| `Vognlys.kicad_sch`        | Skjema                      |
-| `Vognlys.kicad_pcb`        | Kretskort                   |
-| `Vognlys.kicad_pro`        | Prosjektfil                 |
-| `docs/Vognlys.svg`         | Skjemaet eksportert som SVG |
-| `docs/led_buffer_plot.png` | Plott av LED-bufferen       |
-| `docs/led_buffer_plot.py`  | Skript som lager plottet    |
+| Fil                        | Innhold                             |
+|----------------------------|-------------------------------------|
+| `Vognlys.kicad_sch`        | Skjema                              |
+| `Vognlys.kicad_pcb`        | Kretskort                           |
+| `Vognlys.kicad_pro`        | Prosjektfil                         |
+| `docs/Vognlys.svg`         | Skjemaet eksportert som SVG         |
+| `docs/led_buffer_plot.png` | Plott av LED-bufferen               |
+| `docs/led_buffer_plot.py`  | Skript som lager plottet            |
+| `docs/elko_polaritet.svg`  | Polaritet på elektrolyttkondensator |
 
 ## Oppdatere skjemabildet
 
@@ -106,3 +107,14 @@ Alle er 25V. Størrelse er diameter x høyde. Prisen er pr stk ved kjøp av 100 
 
 Jeg kjøpte sist en eske fra AliExpress med et sett av forskjellige verdier. Kan være verdt det.
 Ellers så kjøper du f.eks. 20 stk av hver størrelse og så ser du hva som passer i praksis.
+
+## Polaritet på elektrolyttkondensatorer
+
+![Polaritet på elektrolyttkondensator](docs/elko_polaritet.svg)
+
+Elektrolyttkondensatorer har polaritet og må kobles riktig vei:
+
+1. Minus er merket med en lys stripe med minustegn på siden av kondensatoren.
+2. Beinet på minussiden er kortest, så lenge beina ikke er klippet.
+3. Koble pluss til + på likeretterbroen og minus til −.
+4. Koblet feil vei blir kondensatoren varm, og den kan lekke eller sprekke.
