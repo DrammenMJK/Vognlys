@@ -53,9 +53,11 @@ Konklusjon:
 
 Praktisk:
 
-1. Bruk en kondensator med spenningsklasse 35V.
-2. På DCC: bruk likeretterbro, og lad kondensatoren gjennom ca. 100 ohm med en diode over motstanden, for å begrense startstrømmen.
-3. På analog DC blir lyset svakere når farten går ned. Det hjelper ikke med en kondensator.
+1. Bruk en kondensator med spenningsklasse 25V. Klubben kjører på 14V rms.
+2. På DCC: bruk likeretterbro.
+3. Sett ca. 100 ohm mellom likeretterbroen og kondensatoren, og koble LED-ene over kondensatoren. Når boosteren slår på strømmen igjen, for eksempel etter en kortslutning, lader alle vognene kondensatorene samtidig. Motstanden begrenser startstrømmen, så boosteren ikke tror det er en ny kortslutning.
+4. Hele LED-strømmen går gjennom motstanden og gir et spenningsfall: 10 LED-er på 2 mA gir 20 mA, som er 2V over 100 ohm.
+5. På analog DC blir lyset svakere når farten går ned. Det hjelper ikke med en kondensator.
 
 Plottet lages av `docs/led_buffer_plot.py` (konstantene `V0`, `V_END`, `VF`, `LED_COUNTS` og `CAPACITORS_UF` står øverst i skriptet). Skriptet trenger `matplotlib` og `numpy`, og skriver `led_buffer_plot.png` til arbeidsmappen:
 

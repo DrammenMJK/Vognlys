@@ -1489,13 +1489,23 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 80.01) (xy 86.36 80.01)
+			(xy 60.96 80.01) (xy 71.12 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1f4e5b49-7fc6-43b7-8610-db01f8004944")
+	)
+	(wire
+		(pts
+			(xy 76.2 80.01) (xy 86.36 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afa323a3-b9b4-4920-a64b-394b13c7430b")
 	)
 	(wire
 		(pts
@@ -1529,13 +1539,23 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 38.1) (xy 87.63 38.1)
+			(xy 62.23 38.1) (xy 72.39 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "37301a0b-ab96-4602-b5a4-1935977966b3")
+	)
+	(wire
+		(pts
+			(xy 77.47 38.1) (xy 87.63 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a777ad00-de40-4613-9f50-fc079729606d")
 	)
 	(wire
 		(pts
@@ -1629,13 +1649,23 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 157.48) (xy 86.36 157.48)
+			(xy 60.96 157.48) (xy 71.12 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7b1b03da-7989-4337-9d67-dc122cc255d7")
+	)
+	(wire
+		(pts
+			(xy 76.2 157.48) (xy 86.36 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b24ce00-3932-4206-b6b5-9f88343cd4d2")
 	)
 	(wire
 		(pts
@@ -3071,6 +3101,210 @@
 			(project "Vognlys"
 				(path "/23d679d9-fa21-4e02-91fe-e9457807fe30"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 74.93 38.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19f4723c-b6d4-4949-bc26-5d3d7a8cae88")
+		(property "Reference" "R5"
+			(at 74.93 33.02 90)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 74.93 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 74.93 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 74.93 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "199625cb-2bd8-41b1-9679-530aa9f273c8")
+		)
+		(pin "2"
+			(uuid "d6c8241d-923e-4713-a5d9-37d387a03d16")
+		)
+		(instances
+			(project "Vognlys"
+				(path "/23d679d9-fa21-4e02-91fe-e9457807fe30"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 73.66 80.01 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a82df20-6f28-4806-8545-3d23f4666173")
+		(property "Reference" "R6"
+			(at 73.66 74.93 90)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 73.66 77.47 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 73.66 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "11708da8-7ebd-4fcc-8879-a667f49c3615")
+		)
+		(pin "2"
+			(uuid "663fcdd2-02ea-48a2-9ce4-c2ed83c39274")
+		)
+		(instances
+			(project "Vognlys"
+				(path "/23d679d9-fa21-4e02-91fe-e9457807fe30"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 73.66 157.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b4c3510d-b48f-4597-a25d-3cfc4d246e1d")
+		(property "Reference" "R7"
+			(at 73.66 152.4 90)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 73.66 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 73.66 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7f49d6e8-904b-4e36-80e2-e1168d8d8fb4")
+		)
+		(pin "2"
+			(uuid "90dc5815-543d-420c-bcad-75573331de75")
+		)
+		(instances
+			(project "Vognlys"
+				(path "/23d679d9-fa21-4e02-91fe-e9457807fe30"
+					(reference "R7")
 					(unit 1)
 				)
 			)
